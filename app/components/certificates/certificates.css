@@ -154,3 +154,31 @@
     font-size: 18px;
   }
 }
+
+
+@media (max-width: 680px) {
+  .certificates-grid {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+
+
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+    scroll-padding-inline: var(--gutter);
+    padding-bottom: 8px;
+  }
+
+  .certificates-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .certificate-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+}

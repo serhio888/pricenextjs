@@ -54,6 +54,15 @@ function Footer() {
             />
             <span>Написать в MAX</span>
           </a>
+          <a
+            className="contact"
+            href="https://yandex.ru/maps/?pt=55.476565,57.287256&z=15&l=map"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="ico ico-place" aria-hidden="true"></span>
+            <span>Оса, ул. Степана Разина, 81, каб. 7</span>
+          </a>
         </address>
       </div>
 

@@ -72,7 +72,7 @@ const Header = () => {
                 rel="noreferrer"
               >
                 <span className="ico ico-place" aria-hidden="true"></span>
-                <span>Адрес на Яндекс Картах</span>
+                <span>Оса, ул. Степана Разина, 81, каб. 7</span>
               </a>
             </address>
           </div>
